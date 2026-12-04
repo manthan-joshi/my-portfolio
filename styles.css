@@ -3,34 +3,55 @@
    VOICE   calm, precise, warm; a scientist's notebook, not a product launch
    IDEA    a well-kept sample record: labels, fields, hairline rules
    PICTURE a stream of 10x droplets; a sample label with a barcode strip
-   COLOUR  midnight blue ground, soft white ink, one pale moonlight-blue accent
+   COLOUR  light: white paper, midnight-blue ink; dark: deep midnight ground, moonlight-blue accent
    TYPE    Instrument Serif headlines, Instrument Sans text
    LAYOUT  left-aligned editorial columns, full-width bands, ruled lists
    ============================================ */
 
 :root{
-  color-scheme:dark;
-  --bg:#0b1424;          /* midnight blue */
-  --bg-alt:#101c30;
-  --panel:#101c30;
-  --tile:#0e182b;
-  --ink:#e8edf4;
-  --ink-dim:#a6b2c4;
-  --ink-faint:#7a889f;
-  --line:#1f2c44;
-  --line-strong:#34445f;
-  --accent:#9fc3ea;      /* moonlight blue */
-  --accent-soft:#17263f;
-  --link:#9fc3ea;
-  --deep:#060d19;        /* the darker band */
+  --bg:#ffffff;
+  --bg-alt:#f2f4f8;
+  --panel:#f2f4f8;
+  --tile:#ffffff;
+  --ink:#0e1626;
+  --ink-dim:#546078;
+  --ink-faint:#8590a3;
+  --line:#e2e6ee;
+  --line-strong:#c3cad8;
+  --accent:#24467a;      /* midnight blue, as ink */
+  --accent-soft:#e6edf7;
+  --link:#24467a;
+  --deep:#0a1222;        /* the midnight band */
   --on-deep:#e8edf4;
-  --yellow:#e3bd5a;
+  --deep-accent:#9fc3ea;
+  --yellow:#a36d00;
   --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
   --sans:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
   --wide:1160px;
   --read:700px;
   --r:6px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    color-scheme:dark;
+    --bg:#060b16;          /* deep midnight blue */
+    --bg-alt:#0a1120;
+    --panel:#0a1120;
+    --tile:#08101d;
+    --ink:#e6ebf3;
+    --ink-dim:#a0acbf;
+    --ink-faint:#738199;
+    --line:#172137;
+    --line-strong:#2a3852;
+    --accent:#9fc3ea;      /* moonlight blue */
+    --accent-soft:#132139;
+    --link:#9fc3ea;
+    --deep:#03060d;
+    --on-deep:#e6ebf3;
+    --deep-accent:#9fc3ea;
+    --yellow:#e3bd5a;
+  }
 }
 
 *{margin:0;padding:0;box-sizing:border-box;min-width:0}
@@ -138,12 +159,12 @@ nav{
 /* ====== CTA (deep band) ====== */
 .cta-block{background:var(--deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--on-deep);padding:clamp(56px,8vw,96px) max(20px,5vw,calc((100% - var(--wide)) / 2 + 5vw))}
 .cta-block h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.5vw,64px);line-height:1.02;margin-bottom:16px}
-.cta-block h2 .it{color:var(--accent)}
-.cta-block .sub{font-size:19px;line-height:1.55;color:var(--ink-dim);max-width:48ch;margin-bottom:28px}
+.cta-block h2 .it{color:var(--deep-accent)}
+.cta-block .sub{font-size:19px;line-height:1.55;color:#a0acbf;max-width:48ch;margin-bottom:28px}
 .cta-block .btn-primary{background:var(--on-deep);color:var(--deep);border-color:var(--on-deep)}
-.cta-block .btn-primary:hover{background:var(--accent);border-color:var(--accent)}
-.cta-block .btn-ghost{color:var(--on-deep);border-color:var(--line-strong)}
-.cta-block a:not(.btn){color:var(--accent)}
+.cta-block .btn-primary:hover{background:var(--deep-accent);border-color:var(--deep-accent)}
+.cta-block .btn-ghost{color:var(--on-deep);border-color:#3a4a66}
+.cta-block a:not(.btn){color:var(--deep-accent)}
 
 /* ====== FOOTER ====== */
 footer{max-width:var(--wide);margin:0 auto;padding:40px max(5vw,20px) 28px;font-size:14px;color:var(--ink-dim)}

@@ -208,9 +208,9 @@ Claims already retired, do not reintroduce them anywhere:
 
 ## Easy tweaks
 
-**Look.** A quiet, editorial "sample record": a midnight-blue ground, soft white text, hairline rules, left-aligned columns and squared buttons. Headlines are Instrument Serif, text is Instrument Sans, and small labels use IBM Plex Mono. Any `<span class="it">` inside a headline renders in serif italic, in the accent blue. The homepage hero pairs the headline with a sample-label card (barcode strip and Name / Role / Site / Since / Focus fields). The site is dark in every browser; there is no separate light mode. Keep it inspired by, never copied from, any big product site: no borrowed palettes, pill buttons or stock link phrases.
+**Look.** A quiet, editorial "sample record": white paper with midnight-blue ink by default, a deep midnight ground in dark mode, hairline rules, left-aligned columns and squared buttons. Headlines are Instrument Serif, text is Instrument Sans, and small labels use IBM Plex Mono. Any `<span class="it">` inside a headline renders in serif italic, in the accent blue. The homepage hero pairs the headline with a sample-label card (barcode strip and Name / Role / Site / Since / Focus fields). Light is the default, and dark mode follows the visitor's system setting through the `prefers-color-scheme:dark` block in `styles.css`. Keep it inspired by, never copied from, any big product site: no borrowed palettes, pill buttons or stock link phrases.
 
-**Colours.** All in the `:root` block of `styles.css`. Ground `--bg:#0b1424` (midnight blue), one accent `--accent:#9fc3ea` (pale moonlight blue) for italics, eyebrows, links and bullets, and `--yellow:#e3bd5a` for the droplets that catch a cell. `--deep` is the darker band behind "Let's talk".
+**Colours.** Two blocks at the top of `styles.css`, light then dark; change both. Light: white `--bg`, ink `#0e1626`, accent `#24467a`. Dark: ground `#060b16` (deep midnight blue), accent `#9fc3ea` (moonlight blue). `--yellow` marks the droplets that catch a cell. `--deep` is the midnight band behind "Let's talk" in both modes, with `--deep-accent` for its italics and links.
 
 **Headshot.** Replace `manthan.jpg`, same filename. Square or near-square works best.
 
