@@ -3,298 +3,164 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Manthan Joshi — Biotechnologist, Cell & Gene Therapies</title>
-<meta name="description" content="Manthan Joshi, a biotechnologist at the Whitehead Institute's Genome Technology Core, working on the QC and library prep that sits between a sample and a sequencer.">
+<title>Manthan Joshi — Single Cell and NGS, Whitehead Institute</title>
+<meta name="description" content="Manthan Joshi, a co-op in the Whitehead Institute's Genome Technology Core, running 10x Genomics single cell assays from the chip through to sequencing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body class="about-page">
+<body>
 
 <nav>
-  <a href="index.html" class="brand"><span class="mark">M</span><span>MANTHAN JOSHI</span></a>
+  <a href="index.html" class="brand"><span class="mark">M</span><span>Manthan Joshi</span></a>
   <div class="nav-links">
     <a href="index.html" class="current">Index</a>
     <a href="projects.html">Work</a>
-    <a href="ongoing.html">Ongoing</a>
+    <a href="about.html">About</a>
     <a href="resume.html">Résumé</a>
     <a href="contact.html">Contact</a>
   </div>
 </nav>
 
 <section class="hero">
-  <div class="hero-top">
-    <span><span class="dot"></span>Now at the Whitehead Institute / Genome Technology Core</span>
-    <span>Boston and Cambridge, Massachusetts</span>
+  <div class="wrap">
+    <p class="eyebrow">Manthan Joshi</p>
+    <h1>Single cell, <span class="it">made with care.</span></h1>
+    <p class="subhead">I'm a co-op at the Whitehead Institute, and I spend my days making single cell libraries, from the chip all the way to the sequencer.</p>
+    <div class="cta-row">
+      <a href="projects/whitehead-gtc.html" class="btn btn-primary">See the work</a>
+      <a href="resume.html" class="more">Résumé</a>
+    </div>
   </div>
 
-  <h1 class="hero-headline">
-    <span class="line line1"><span class="reveal"><span>Sample</span></span></span>
-    <span class="line line2"><span class="reveal"><span>to</span></span></span>
-    <span class="line line3"><span class="reveal"><span>sequencer.</span></span></span>
-  </h1>
+  <!-- Droplet stream. Most droplets hold a bead and nothing else; a few catch a cell. -->
+  <div class="stream-tile" aria-hidden="true">
+    <div class="stream">
+      <span class="drop" style="--y:34px;--s:24px;--o:.5;--t:26s;--d:-3s;--sx:8%"></span>
+      <span class="drop" style="--y:30px;--s:24px;--o:.5;--t:26s;--d:-10s;--sx:34%"></span>
+      <span class="drop cell" style="--y:36px;--s:24px;--o:.5;--t:26s;--d:-16s;--sx:58%"></span>
+      <span class="drop" style="--y:32px;--s:24px;--o:.5;--t:26s;--d:-22s;--sx:84%"></span>
 
-  <div class="hero-foot">
-    <p class="hero-intro">
-      Since October 2026 I've worked in the Genome Technology Core at the <span class="hl">Whitehead Institute</span>, on the QC and library prep that decides whether a sample is worth sequencing. Trained in cell and gene therapy, and heading for process and analytical development.
-    </p>
+      <span class="drop" style="--y:89px;--d:0s;--sx:4%"></span>
+      <span class="drop" style="--y:89px;--d:-2.25s;--sx:16%"></span>
+      <span class="drop cell" style="--y:89px;--d:-4.5s;--sx:28%"></span>
+      <span class="drop" style="--y:89px;--d:-6.75s;--sx:40%"></span>
+      <span class="drop" style="--y:89px;--d:-9s;--sx:52%"></span>
+      <span class="drop" style="--y:89px;--d:-11.25s;--sx:64%"></span>
+      <span class="drop" style="--y:89px;--d:-13.5s;--sx:76%"></span>
+      <span class="drop cell" style="--y:89px;--d:-15.75s;--sx:88%"></span>
 
-    <div class="hero-img-wrap">
-      <img src="manthan.jpg" class="hero-img" alt="Manthan Joshi">
+      <span class="drop" style="--y:160px;--s:30px;--o:.75;--t:21s;--d:-1s;--sx:12%"></span>
+      <span class="drop" style="--y:156px;--s:30px;--o:.75;--t:21s;--d:-6s;--sx:36%"></span>
+      <span class="drop" style="--y:162px;--s:30px;--o:.75;--t:21s;--d:-11s;--sx:60%"></span>
+      <span class="drop cell" style="--y:158px;--s:30px;--o:.75;--t:21s;--d:-15s;--sx:72%"></span>
+      <span class="drop" style="--y:160px;--s:30px;--o:.75;--t:21s;--d:-19s;--sx:94%"></span>
     </div>
-
-    <div class="hero-cta">
-      <a href="projects/whitehead-gtc.html" class="btn btn-primary">The Whitehead Work →</a>
-      <a href="projects.html" class="btn btn-ghost">All Projects</a>
-      <a href="resume.html" class="btn btn-ghost">Résumé</a>
-    </div>
+    <p class="stream-cap">A 10x chip makes thousands of droplets like these, each about a nanoliter. Most only ever hold a bead, and the few that catch a cell are where the data comes from.<br><i class="k-bead"></i>Bead<i class="k-cell"></i>Cell</p>
   </div>
 </section>
 
-<div class="scroller">
-  <div class="scroller-track">
-    <span>Fragment Analyzer</span><span class="star">·</span>
-    <span>10x Genomics</span><span class="star">·</span>
-    <span>NGS Library Prep</span><span class="star">·</span>
-    <span>Library QC</span><span class="star">·</span>
-    <span>CRISPR / Cas9</span><span class="star">·</span>
-    <span>Recombinant Protein</span><span class="star">·</span>
-    <span>CGT Regulation</span><span class="star">·</span>
-    <span>Fragment Analyzer</span><span class="star">·</span>
-    <span>10x Genomics</span><span class="star">·</span>
-    <span>NGS Library Prep</span><span class="star">·</span>
-    <span>Library QC</span><span class="star">·</span>
-    <span>CRISPR / Cas9</span><span class="star">·</span>
-    <span>Recombinant Protein</span><span class="star">·</span>
-    <span>CGT Regulation</span><span class="star">·</span>
-  </div>
-</div>
-
-<!-- ================= NOW: WHITEHEAD ================= -->
-<section class="now">
-  <div class="now-card">
-    <div class="now-kicker">
-      <span class="live">Now</span>
-      <span>Whitehead Institute for Biomedical Research</span>
-      <span>Genome Technology Core</span>
-      <span>Since October 2026</span>
+<!-- ================= WORK ================= -->
+<section class="band alt">
+  <div class="wrap">
+    <div class="section-label">
+      <span>The work.</span>
+      <span><a href="projects.html" class="more">All projects</a></span>
     </div>
 
-    <div class="now-grid">
-      <div class="now-body">
-        <h2>Fail the sample early, <span class="it">not the run late.</span></h2>
-        <p>The Genome Technology Core is Whitehead's sequencing facility. Labs from Whitehead, MIT and beyond send in RNA, DNA and cells. The core checks them, turns them into libraries and sequences them. A sample can't be collected twice, so every QC gate before the sequencer is there to catch a failure while it's still cheap.</p>
-        <p>That's where I work. I set up and run Fragment Analyzer plates on my own, from reading the submission to choosing the kit, the dilution and the plate map. Alongside that I'm learning the 10x Genomics single cell workflow from GEM loading through to finished V(D)J and gene expression libraries.</p>
-        <div class="cta-row">
-          <a href="projects/whitehead-gtc.html" class="btn btn-primary">Read the Case Study →</a>
+    <div class="tiles">
+      <a href="projects/whitehead-gtc.html" class="tile big">
+        <p class="eyebrow">Now, at the Whitehead Institute</p>
+        <h3>One cell, one bead, <span class="it">one barcode.</span></h3>
+        <p>I joined the Genome Technology Core in October knowing single cell sequencing mostly from papers. These few months have been about learning it with my hands, run after run, and I now carry every 10x assay the core offers on my own, from loading the chip to putting libraries on the AVITI.</p>
+        <div class="chips">
+          <span>3′ GEX</span><span>3′ with protein</span><span>5′ GEX and V(D)J</span><span>5′ with protein and V(D)J</span><span>On-chip multiplexing</span><span>Next GEM v3.1</span><span>Epi Multiome</span>
         </div>
+        <span class="more">Learn more</span>
+      </a>
+
+      <a href="projects/pd-report.html" class="tile">
+        <p class="eyebrow dim">Process development</p>
+        <h3>A CRISPR run that didn't work, <span class="it">and why.</span></h3>
+        <p>Ten months after the module ended I went back through every raw number to find where the information got lost. Nothing in it worked the first time, and it's still the project I'm proudest of.</p>
+        <span class="more">Read the report</span>
+      </a>
+
+      <a href="projects/m4-membrane.html" class="tile">
+        <p class="eyebrow dim">Undergraduate thesis</p>
+        <h3>Getting a membrane protein <span class="it">to dissolve.</span></h3>
+        <p>The first time I really felt what a research problem is like. Solubilization was the bottleneck, and a new detergent buffer brought soluble recovery up by roughly 48%.</p>
+        <span class="more">Read more</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PATH ================= -->
+<section class="band">
+  <div class="wrap">
+    <div class="section-label">
+      <span>The path so far.</span>
+      <span><a href="about.html" class="more">More about me</a></span>
+    </div>
+
+    <div class="tl">
+      <div class="tl-row">
+        <div class="when">Oct 2026 to now</div>
+        <div class="role">Co-op, <span class="it">Genome Technology Core</span></div>
+        <div class="where">Whitehead Institute, Cambridge</div>
       </div>
-
-      <div>
-        <div class="ladder">
-          <div class="ladder-row">
-            <div class="what">Fragment Analyzer plates<small>Kit choice, dilution plan, plate map, run, trace review</small></div>
-            <span class="pill ind">Independent</span>
-          </div>
-          <div class="ladder-row">
-            <div class="what">Bioanalyzer queue<small>Internal and external submissions</small></div>
-            <span class="pill ind">Independent</span>
-          </div>
-          <div class="ladder-row">
-            <div class="what">10x V(D)J amplification and cleanup<small>GEM-X 5′, on-chip multiplexing</small></div>
-            <span class="pill ind">Independent</span>
-          </div>
-          <div class="ladder-row">
-            <div class="what">10x GEM loading and library construction<small>Gene expression and V(D)J</small></div>
-            <span class="pill sup">Supervised</span>
-          </div>
-          <div class="ladder-row">
-            <div class="what">Sample intake, Watchmaker mRNA prep<small>Bulk RNA-seq</small></div>
-            <span class="pill sup">Supervised</span>
-          </div>
-          <div class="ladder-row">
-            <div class="what">KAPA qPCR library quantification<small>epMotion serial dilutions</small></div>
-            <span class="pill">Assisted</span>
-          </div>
-        </div>
-        <p class="ladder-note">Each label comes from a dated work journal that records whether I observed, assisted, worked under supervision or worked independently.</p>
+      <div class="tl-row">
+        <div class="when">Jan to Apr 2026</div>
+        <div class="role">Teaching Assistant, <span class="it">Cell and Gene Therapies</span></div>
+        <div class="where">Northeastern University</div>
+      </div>
+      <div class="tl-row">
+        <div class="when">Sept 2024 to Dec 2026</div>
+        <div class="role">MS, <span class="it">Cell and Gene Therapies</span></div>
+        <div class="where">Northeastern University</div>
+      </div>
+      <div class="tl-row">
+        <div class="when">Jun to Aug 2025</div>
+        <div class="role">Management Essentials, <span class="it">certificate</span></div>
+        <div class="where">Harvard Business School</div>
+      </div>
+      <div class="tl-row">
+        <div class="when">Aug 2023 to Aug 2024</div>
+        <div class="role">Associate Scientist, <span class="it">Reagene Biosciences</span></div>
+        <div class="where">Bangalore, India</div>
+      </div>
+      <div class="tl-row">
+        <div class="when">Jan to Aug 2023</div>
+        <div class="role">Undergraduate thesis, <span class="it">Tranalab</span></div>
+        <div class="where">Centre for Human Genetics, Bangalore</div>
+      </div>
+      <div class="tl-row">
+        <div class="when">Aug 2019 to Jul 2023</div>
+        <div class="role">BTech, <span class="it">Biotechnology</span></div>
+        <div class="where">Manipal Institute of Technology</div>
       </div>
     </div>
-
-    <div class="path">
-      <div class="path-step mine"><span class="n">i</span><h5>Intake</h5><p>Is there enough, and is it intact?</p></div>
-      <div class="path-step mine"><span class="n">ii</span><h5>Sample QC</h5><p>Qubit, Fragment Analyzer, Bioanalyzer</p></div>
-      <div class="path-step mine"><span class="n">iii</span><h5>Library prep</h5><p>10x single cell, Watchmaker mRNA</p></div>
-      <div class="path-step mine"><span class="n">iv</span><h5>Library QC</h5><p>Mass, size, and functional molarity</p></div>
-      <div class="path-step"><span class="n">v</span><h5>Pool</h5><p>The point of no return</p></div>
-      <div class="path-step"><span class="n">vi</span><h5>Sequence</h5><p>NovaSeq, AVITI, MiSeq, Nanopore</p></div>
-    </div>
   </div>
 </section>
 
-<!-- ================= ABOUT ================= -->
-<section class="section about-page">
-  <div class="section-label">
-    <span class="num">01</span>About
-    <span class="line"></span>
-    <span>§ 01 / 04</span>
-  </div>
-
-  <div class="long-grid">
-    <div class="label">The long version</div>
-    <div class="body">
-      <p>I'm a biotechnologist with a deep interest in cell and gene therapy, drawn to the kind of science that doesn't just explain life but tries to fix it at the molecular level.</p>
-
-      <p>My training started at MIT Manipal with a BTech in Biotechnology. My undergrad thesis at Tranalab in Bangalore was a full expression and purification process for a recombinant membrane protein, and it taught me what a real research problem feels like. A year at Reagene Biosciences followed, a 3D bioprinting startup where I watched science meet deadlines and grant cycles for the first time. That arc is why I came to Northeastern for the MS in Cell and Gene Therapies, and why I added the HBS Management Essentials certificate alongside it.</p>
-
-      <span class="pull">The space between a sample and a result you can trust.</span>
-
-      <p>The Whitehead core is where that stopped being abstract. Every day there is about whether a measurement can be trusted before anything gets decided on it. I care about that more than anything else I've worked on.</p>
-
-      <p>If you're building something in biotech, CGT, or genomics, I'd love to connect. I'm always up for a good conversation or a sharp research idea.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= DIRECTION ================= -->
-<section class="section" style="border-top:1px solid var(--line);padding-top:5rem">
-  <div class="section-label">
-    <span class="num">02</span>Direction
-    <span class="line"></span>
-    <span>§ 02 / 04</span>
-  </div>
-
-  <div class="long-grid">
-    <div class="label">Where I'm heading</div>
-    <div class="body">
-      <p>I'm aiming at process development, analytical development and CMC for cell and gene therapies. These are the teams that decide how a therapy gets made, how it gets measured, and how anyone knows a batch is good.</p>
-
-      <p>A sequencing core turns out to be good training for that. Intake specs, acceptance criteria, a QC gate before every expensive step, and records that have to hold up after the sample is gone. <span class="pull-inline">Release testing for a CGT product asks the same questions with higher stakes.</span></p>
-
-      <p>The HPRT1 process development report, the regulatory coursework on MHRA and Health Canada, and the CurcuNano pitch all point the same way. Over time I want to carry that technical grounding into the decisions further up, about which programs move forward and how they get built.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= HOW I WORK ================= -->
-<section class="section" style="border-top:1px solid var(--line);padding-top:5rem">
-  <div class="section-label">
-    <span class="num">03</span>How I work
-    <span class="line"></span>
-    <span>§ 03 / 04</span>
-  </div>
-
-  <div style="max-width:900px">
-    <h2 style="font-family:'DM Serif Display',serif;font-size:clamp(2.5rem,5vw,4rem);font-weight:400;letter-spacing:-0.025em;line-height:1.05;margin-bottom:2rem">I write down what went wrong, <span style="font-style:italic;color:var(--accent)">and why.</span></h2>
-    <div style="font-size:1.15rem;line-height:1.6;color:var(--ink)">
-      <p style="margin-bottom:1.5rem">At the core I keep a failure file alongside the work log. One line per thing that went wrong, what caused it, and the rule that stops it happening again. One entry came from a sample sheet where I filled a cut-off column from the previous run's pattern instead of reading it. The rule now is that a field I can't read goes in blank and flagged. A sheet that refuses to produce a plan is safer than one that produces a confident wrong one.</p>
-
-      <p style="margin-bottom:1.5rem">The same habit runs through the HPRT1 process development report, where I went back through ten-month-old raw plate data to find which step had lost the information. It also shaped my time as Vice President of the Graduate Biotech and Bioinfo Association, where most of the job was following up on the email nobody answered.</p>
-
-      <p>Give me the goal and the context and I'll move quickly, ask the right questions, and follow through.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= TIMELINE ================= -->
-<section class="section" style="border-top:1px solid var(--line);padding-top:5rem;padding-bottom:2rem">
-  <div class="section-label">
-    <span class="num">04</span>Path so far
-    <span class="line"></span>
-    <span>§ 04 / 04</span>
-  </div>
-
-  <div class="long-grid" style="margin-top:2rem">
-    <div class="label">What I keep learning</div>
-    <div class="body">
-      <p>Looking across the projects so far, two things keep coming back. The work I've loved most is the kind where science has to translate into something else. A protocol, a QC call, a regulatory argument, a story a patient can follow. That translation is its own craft, and I'm still learning it.</p>
-
-      <p>The other thing is people. <span class="pull-inline">The mentors, PIs, and colleagues who saw value in my contribution, even when I was still figuring out what that was, are the reason any of this moved forward.</span> I hope I get to keep finding rooms full of people like that.</p>
-    </div>
-  </div>
-</section>
-
-<div class="timeline">
-  <div class="timeline-item">
-    <div class="when">Oct 2026 to now</div>
-    <div>
-      <h3>Genome Technology Core, <span class="it">Whitehead Institute</span></h3>
-      <div class="where">Cambridge, Massachusetts</div>
-      <p>Sample and library QC on the Fragment Analyzer and Bioanalyzer, run independently. Hands-on with 10x Genomics GEM-X single cell workflows, Watchmaker mRNA library prep, Qubit, and KAPA qPCR library quantification. <a href="projects/whitehead-gtc.html" style="color:var(--accent)">Case study →</a></p>
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <div class="when">Jan to Apr 2026</div>
-    <div>
-      <h3>Teaching Assistant, <span class="it">Cell and Gene Therapies</span></h3>
-      <div class="where">Northeastern University, Boston</div>
-      <p>Office hours and discussion sessions for the graduate CGT course, translating current CAR-T and iPSC-to-T-cell literature for students from mixed scientific backgrounds, and written feedback on project deliverables.</p>
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <div class="when">Sept 2024 to Dec 2026</div>
-    <div>
-      <h3>MS Cell and Gene <span class="it">Therapies</span></h3>
-      <div class="where">Northeastern University, Boston</div>
-      <p>Coursework across immunology, CGT, stem cells and regeneration, regulatory landscapes, advanced drug delivery, bioprocessing, and bioinformatics. Graduate research on CRISPR/Cas9 editing in CHO cells.</p>
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <div class="when">Jun to Aug 2025</div>
-    <div>
-      <h3>HBS Management <span class="it">Essentials</span></h3>
-      <div class="where">Harvard Business School, Boston</div>
-      <p>Eight-week, thirty-five hour program on decision-making, implementation, organizational learning, and change management. Took it to sharpen the non-science half of this career.</p>
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <div class="when">Aug 2023 to Aug 2024</div>
-    <div>
-      <h3>Associate Scientist, <span class="it">Reagene Biosciences</span></h3>
-      <div class="where">Bangalore, India</div>
-      <p>3D bioprinting of human tissue models as alternatives to animal testing. ELISA development, cell-based bioassays, HPLC, and cell line maintenance for the bioink process, alongside investor decks, grant proposals, and market research.</p>
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <div class="when">Jan to Aug 2023</div>
-    <div>
-      <h3>Undergraduate Research Intern, <span class="it">Tranalab</span></h3>
-      <div class="where">Centre for Human Genetics, Bangalore</div>
-      <p>Thesis project on enhancing solubilization and purification of M4, a recombinant membrane protein domain. Optimized expression in E. coli BL21(DE3), ran Ni-NTA chromatography and SDS-PAGE. Awarded first rank in the 2019 batch.</p>
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <div class="when">Aug 2019 to Jul 2023</div>
-    <div>
-      <h3>BTech <span class="it">Biotechnology</span></h3>
-      <div class="where">Manipal Institute of Technology (MAHE)</div>
-      <p>Minor in Pharmaceutical Biotechnology. Coursework across genetics, immunology, bioinformatics, microbiology, biochemistry, and bioprocess engineering.</p>
-    </div>
-  </div>
-</div>
-
-<section class="cta-block">
-  <h2>Let's <span class="it">talk.</span></h2>
-  <p class="sub">Most of the interesting stuff doesn't fit on a webpage. I'd love to hear what you're working on, or what you're curious about.</p>
+<section class="cta-block band alt">
+  <h2>Let's talk.</h2>
+  <p class="sub">If you're building something in single cell, genomics or cell and gene therapy, I'd really love to hear about it. I'm always up for a good conversation.</p>
   <div class="cta-row">
-    <a href="projects/whitehead-gtc.html" class="btn btn-primary">The Whitehead Work →</a>
-    <a href="mailto:manthan2001@gmail.com" class="btn btn-ghost">Email Me</a>
+    <a href="mailto:manthan2001@gmail.com" class="btn btn-primary">Email me</a>
+    <a href="https://www.linkedin.com/in/manthansjoshi/" target="_blank" class="more">LinkedIn</a>
   </div>
 </section>
 
 <footer>
   <div class="footer-grid">
-    <div class="footer-brand">Manthan <em>Joshi.</em><span>CGT / Boston / 2026</span></div>
+    <div class="footer-brand">Manthan <em>Joshi.</em><span>Boston, Massachusetts</span></div>
     <div>
       <h4>Navigate</h4>
       <a href="projects.html">Work</a>
+      <a href="about.html">About</a>
       <a href="resume.html">Résumé</a>
       <a href="contact.html">Contact</a>
     </div>
@@ -310,8 +176,8 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <div>© 2026 MANTHAN SHRIRAM JOSHI</div>
-    <div>DESIGNED IN BOSTON</div>
+    <div>© 2026 Manthan Shriram Joshi</div>
+    <div>Designed in Boston</div>
   </div>
 </footer>
 

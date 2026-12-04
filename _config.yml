@@ -1,0 +1,7 @@
+# GitHub Pages (Jekyll) build settings.
+# graveyard/ holds retired pages that stay in the repo but are not published.
+# resume-source/ is the editable résumé source, not a page.
+exclude:
+  - graveyard
+  - resume-source
+  - README.md

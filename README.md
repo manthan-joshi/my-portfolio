@@ -11,9 +11,9 @@ A multi-page static portfolio site. No JavaScript, no build step, no dependencie
 
 ```
 my-portfolio/
-  index.html              Home (Whitehead lead + About + Direction + How I Work + Timeline)
-  projects.html           Work index, finished projects
-  ongoing.html            In-progress projects
+  index.html              Home: hero with droplet stream, three work tiles, compact timeline
+  about.html              Background, this year, direction, how I work
+  projects.html           Work index
   resume.html             Résumé page with embedded PDF
   contact.html            Contact
   styles.css              Shared stylesheet
@@ -23,6 +23,9 @@ my-portfolio/
     resume.html           Editable résumé source
     build.js              Regenerates resume.pdf (node resume-source/build.js)
   undergrad-thesis.pdf    M4 thesis (linked from the M4 page)
+  _config.yml             Pages build settings; keeps graveyard/ and resume-source/ off the site
+  graveyard/              Retired pages, kept in the repo but never published
+    ongoing.html          The old Ongoing page (Release, Scale)
   projects/
     pd-report.html        Deviation
     crispr-thesis.html    HPRT1
@@ -57,7 +60,7 @@ Each project has a short codename shown on cards and page heros.
 
 Numbers are IDs, not rank. Assign the next one up when you add a project.
 
-**In progress**, on `ongoing.html`, no number until they ship:
+**Retired in progress work**, now in `graveyard/ongoing.html`, never shipped:
 
 | Code    | Full title                                       |
 |---------|--------------------------------------------------|
@@ -138,20 +141,9 @@ Add the file to the structure block and the codename to the table.
 
 ---
 
-## How ongoing projects work
+## The graveyard
 
-`ongoing.html` holds work that's underway but not finished. Cards there are `<div class="proj-card">` rather than `<a class="proj-card">`, because there's nowhere to link yet. The `foot` shows a drafting window instead of an arrow.
-
-**To add one:** copy an existing card block on that page, change the `code-name`, `code-meta`, `<h3>`, paragraph, and the date in the `foot`.
-
-**To promote one to finished:**
-
-1. Build a page for it in `projects/` following the steps above
-2. Add a `proj-card` for it on `projects.html`
-3. Delete its card from `ongoing.html`
-4. Move its codename from the in-progress table above into the numbered one
-
-If `ongoing.html` ever empties out, take the link out of the nav rather than leaving an empty page up.
+`graveyard/` holds pages that have been retired but are worth keeping. `_config.yml` excludes it from the GitHub Pages build, so nothing in it is published or reachable by URL. To bring a page back, move it to the repo root (or `projects/`), fix its nav and stylesheet paths, and link it from somewhere.
 
 ---
 
@@ -163,7 +155,7 @@ Five items, in this order, on every page. Root pages:
   <div class="nav-links">
     <a href="index.html">Index</a>
     <a href="projects.html">Work</a>
-    <a href="ongoing.html">Ongoing</a>
+    <a href="about.html">About</a>
     <a href="resume.html">Résumé</a>
     <a href="contact.html">Contact</a>
   </div>
@@ -197,7 +189,7 @@ Also update the snapshot on `resume.html` (Roles, Research, Core skills) when th
 
 An audit in August 2026 found several claims on this site that the underlying data did not support. They were removed. These rules exist so it doesn't happen again.
 
-- **Nothing goes on the site before it exists.** Ongoing projects live on `ongoing.html` with an honest status, not on the Work page with a finished framing.
+- **Nothing goes on the site before it exists.** Unfinished work stays off the site, or goes up with an honest status, never with a finished framing.
 - **Never publish a number you haven't checked against the source.** If a figure is uncertain, write around it. The `pd-report.html` copy is deliberately written to avoid a unit conversion that hasn't been verified against the protocol.
 - **Watch the vocabulary.** "Qualification plan" and "screening design" describe documents that exist. "Assay qualification" and "DOE" are skill claims with formal meanings, and they stay off the site until the underlying work is done.
 - **A page correcting itself is fine. A page contradicting another page is not.** If you change a claim on one page, search the whole repo for it. Ctrl+Shift+F in the browser editor.
@@ -216,17 +208,15 @@ Claims already retired, do not reintroduce them anywhere:
 
 ## Easy tweaks
 
-**Accent colour.** `styles.css`, `--accent: #ff5b1f;` near the top. Deep blue `#2840d1`, forest green `#1a5234`, soft burgundy `#8b2e3f`.
+**Look.** Light, quiet product-page style: one sans-serif family (system SF Pro on Apple devices, Inter elsewhere), two-tone headlines, rounded tiles. Any `<span class="it">` inside a headline renders as the gray second tone. Dark mode follows the visitor's system setting, with its own colour block under `prefers-color-scheme:dark` in `styles.css`.
 
-**Background.** `--bg: #0f0f0e;` in the same block.
+**Colours.** `--accent:#bf4800` is used sparingly for eyebrows and highlights. `--link` and `--btn` are the blue for links and buttons. Change both the light and dark blocks.
 
 **Headshot.** Replace `manthan.jpg`, same filename. Square or near-square works best.
 
-**Whitehead feature.** `index.html`, find `<!-- ================= NOW: WHITEHEAD ================= -->`. The role labels in the ladder (Independent, Supervised, Assisted) come from the GTC work journal. Only promote one when the journal does.
+**Droplet stream.** `index.html`, the `<div class="stream">` block. Each `<span class="drop">` is one droplet; add `cell` to its class to give it a cell. `--y` sets the lane, `--d` the delay, `--sx` the resting position for visitors with reduced motion.
 
-**About bio.** `index.html`, find `<!-- ================= ABOUT ================= -->`.
-
-**Direction section.** `index.html`, find `<!-- ================= DIRECTION ================= -->`.
+**About, direction, how I work.** All on `about.html`.
 
 **Contact details.** `contact.html`, the contact-list section.
 
@@ -258,19 +248,17 @@ The comparison table and the workflow both collapse to one column below 900px. N
 - Contractions are fine. Short sentences are better
 - Primary contact is `manthan2001@gmail.com`. Phone is on the Contact page, remove it if you'd rather it wasn't public
 - GitHub username `manthan-joshi` is linked in every footer. Update everywhere if it ever changes
-- Fonts load from Google Fonts: DM Serif Display, Archivo, JetBrains Mono
+- Voice: warm, first person, reflective, flowing sentences joined with commas. Gratitude where it's real. Specific over grand
+- Fonts: system SF Pro on Apple devices, Inter from Google Fonts elsewhere
 
 ---
 
 ## Open items
 
-- **Whitehead job title.** The GTC work journal doesn't record your title, so the site and résumé name the core but not a role. Add it to the hero, the timeline, `resume.html` and `resume-source/resume.html` once confirmed
-- **Whitehead content is methods only.** No customer, PI, sample or sequence data, no lab names, no prices. Keep it that way, and check anything new against the IP agreement before it goes up
+- **Whitehead title** is Co-op for now. Update the hero, timeline, Whitehead page, `resume.html` and `resume-source/resume.html` if it changes
+- **Whitehead content is methods only.** No customer, PI, sample or sequence data, no lab names, no prices. The 10x protocols are core documents: describe, never link or quote. Check anything new against the IP agreement
 - `crispr-thesis.html` links out to `manthan-joshi.github.io/CRISPR-Project/`. That write-up predates the audit and may still report an ICE indel rate. Check it or drop the link
 - The Graduate degree date says December 2026. Update once it's conferred
-- Update the ladder on the homepage as GTC skills move from supervised to independent
-
-Done in the December 2026 revamp: the homepage now leads with Whitehead, the Direction section leads with PD, AD and CMC, "LNP Delivery" is gone from the scroller, the Ongoing nav link is on every page, the Reagene title matches the résumé (Associate Scientist), and the résumé PDF no longer carries the retired claims.
 
 ---
 

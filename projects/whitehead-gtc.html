@@ -3,181 +3,240 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Whitehead Genome Technology Core — Manthan Joshi</title>
-<meta name="description" content="Sample and library QC, Fragment Analyzer and 10x Genomics single cell work at the Whitehead Institute's Genome Technology Core.">
+<title>10x Single Cell at the Whitehead — Manthan Joshi</title>
+<meta name="description" content="10x Genomics single cell work at the Whitehead Institute's Genome Technology Core, from the chip through library construction, QC, qPCR and sequencing on the AVITI.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
 
 <nav>
-  <a href="../index.html" class="brand"><span class="mark">M</span><span>MANTHAN JOSHI</span></a>
+  <a href="../index.html" class="brand"><span class="mark">M</span><span>Manthan Joshi</span></a>
   <div class="nav-links">
-    <a href="../index.html">Index</a>    <a href="../projects.html" class="current">Work</a>
-    <a href="../ongoing.html">Ongoing</a>
+    <a href="../index.html">Index</a>
+    <a href="../projects.html" class="current">Work</a>
+    <a href="../about.html">About</a>
     <a href="../resume.html">Résumé</a>
     <a href="../contact.html">Contact</a>
   </div>
 </nav>
 
 <section class="page-hero">
-  <div class="kicker">§ Work / 10 · Current</div>
-  <div class="code-stamp"><span class="stamp-label">Code</span><span class="stamp-name">Core</span></div>
-  <h1>Sample to sequencer, <span class="it">at the Whitehead.</span></h1>
-  <p class="subtitle">Since October 2026 I've worked in the Genome Technology Core at the Whitehead Institute in Cambridge. It's a fee-for-service sequencing facility, and my part of it is checking samples and libraries before they're allowed near a sequencer.</p>
+  <div class="kicker">Genome Technology Core, Whitehead Institute</div>
+  <h1>One cell, one bead, <span class="it">one barcode.</span></h1>
+  <p class="subtitle">Since October 2026 I've been a co-op in the core, and these few months have taught me single cell sequencing in a way no paper could. I now run every 10x assay the core offers on my own, from the chip to the sequencer.</p>
 </section>
 
 <article class="proj-page">
-  <a href="../projects.html" class="back">← Back to all work</a>
+  <a href="../projects.html" class="back">‹ All work</a>
 
   <div class="meta-row">
-    <div class="item"><strong>Where</strong>Whitehead Institute, Cambridge</div>
+    <div class="item"><strong>Role</strong>Co-op</div>
     <div class="item"><strong>Since</strong>October 2026</div>
-    <div class="item"><strong>Focus</strong>Sample and library QC, 10x single cell</div>
-    <div class="item"><strong>Record</strong>Dated work journal and failure file</div>
+    <div class="item"><strong>Where</strong>Cambridge, MA</div>
+    <div class="item"><strong>Scope</strong>Chip to sequencer, all independent</div>
   </div>
 
-  <p class="lead">Labs send the core RNA, DNA and cells, and get sequencing data back two to three weeks later. In between, every sample goes through a series of gates. Is there enough, is it intact, is it clean, did the library build, will it actually sequence? A core can't collect a customer's sample a second time. The tissue is gone and the timepoint has passed. So the whole operation comes down to one idea: fail a sample early and cheaply, rather than a run late and expensively.</p>
+  <p class="lead">There's a moment on chip day when you realize the cells in front of you can't be collected again. Someone spent weeks, sometimes years, getting to that sample, and it's in your hands for a few minutes before it becomes droplets. I've found so much meaning in taking that seriously, and it's shaped the way I think about every step that comes after it.</p>
 
-  <h2>How a sample <span class="it">moves through the core</span></h2>
-  <p>The first four stages are where I work. Everything after pooling depends on them being right, because once libraries are pooled, the index barcode and the database record are the only things linking a read to the lab that sent it.</p>
+  <h2>What I run.</h2>
+  <p>These are the 10x Genomics assays I carry from start to finish without supervision. They span both the newer GEM-X chemistries and the older Next GEM generation, with and without on-chip multiplexing, and between them they produce every library type the core sends out.</p>
+</article>
 
-  <div class="workflow">
-    <div class="workflow-step">
-      <div class="num">I</div>
-      <h5>Intake</h5>
-      <p>Volume, concentration and size for every tube</p>
-    </div>
-    <div class="workflow-step">
-      <div class="num">II</div>
-      <h5>Sample QC</h5>
-      <p>Qubit, Fragment Analyzer, Bioanalyzer</p>
-    </div>
-    <div class="workflow-step">
-      <div class="num">III</div>
-      <h5>Library Prep</h5>
-      <p>10x single cell, Watchmaker mRNA</p>
-    </div>
-    <div class="workflow-step">
-      <div class="num">IV</div>
-      <h5>Library QC</h5>
-      <p>Mass, size distribution, qPCR molarity</p>
-    </div>
-    <div class="workflow-step">
-      <div class="num">V</div>
-      <h5>Pool and Sequence</h5>
-      <p>The point of no return</p>
-    </div>
+<div class="wide-block">
+  <div class="assay-wrap">
+    <table class="assay-table">
+      <thead>
+        <tr><th>Assay</th><th>Chemistry</th><th>Multiplexing</th><th>Libraries out</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>3′ gene expression</td><td>GEM-X Universal 3′ v4</td><td>On-chip, 4-plex</td><td><span class="lib gex">GEX</span></td></tr>
+        <tr><td>3′ with cell surface protein</td><td>GEM-X Universal 3′ v4</td><td>On-chip, 4-plex</td><td><span class="lib gex">GEX</span><span class="lib adt">Protein</span></td></tr>
+        <tr><td>3′ with cell surface protein</td><td>GEM-X Universal 3′ v4</td><td>Standard chip</td><td><span class="lib gex">GEX</span><span class="lib adt">Protein</span></td></tr>
+        <tr><td>5′ gene expression and V(D)J</td><td>GEM-X Universal 5′ v3</td><td>On-chip, 4-plex</td><td><span class="lib gex">GEX</span><span class="lib vdj">V(D)J</span></td></tr>
+        <tr><td>5′ with protein and V(D)J</td><td>GEM-X Universal 5′ v3</td><td>On-chip, 4-plex</td><td><span class="lib gex">GEX</span><span class="lib vdj">V(D)J</span><span class="lib adt">Protein</span></td></tr>
+        <tr><td>3′ gene expression</td><td>Chromium Next GEM 3′ v3.1</td><td>Standard chip</td><td><span class="lib gex">GEX</span></td></tr>
+        <tr><td>Epi Multiome</td><td>Chromium Next GEM Multiome</td><td>Standard chip</td><td><span class="lib atac">ATAC</span><span class="lib gex">GEX</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<article class="proj-page">
+  <h2>From the chip <span class="it">to the sequencer.</span></h2>
+  <p>A 10x run is long, and it only works if every handoff is clean. I do each of these steps on my own now, which still feels a little unreal given where I started in October.</p>
+</article>
+
+<div class="wide-block">
+  <div class="flow">
+    <div class="flow-step"><span class="n">1</span><h5>Cells or nuclei</h5><p>Count, viability, buffer</p></div>
+    <div class="flow-step"><span class="n">2</span><h5>Chip and GEMs</h5><p>Loading, partitioning, RT</p></div>
+    <div class="flow-step"><span class="n">3</span><h5>cDNA</h5><p>Recovery, cleanup, amplification</p></div>
+    <div class="flow-step"><span class="n">4</span><h5>Libraries</h5><p>GEX, V(D)J, protein, ATAC</p></div>
+    <div class="flow-step"><span class="n">5</span><h5>QC</h5><p>Qubit, Fragment Analyzer</p></div>
+    <div class="flow-step"><span class="n">6</span><h5>qPCR</h5><p>KAPA quant, epMotion dilutions</p></div>
+    <div class="flow-step"><span class="n">7</span><h5>Pool</h5><p>Normalize to molarity</p></div>
+    <div class="flow-step"><span class="n">8</span><h5>Sequence</h5><p>Element AVITI</p></div>
+  </div>
+</div>
+
+<article class="proj-page">
+  <h2>How it works.</h2>
+  <p>The whole method rests on one idea. Each cell's RNA gets an address while the cell is still alone in its droplet, and once that address is part of every molecule's sequence, everything can be pooled into one tube without losing track of where it came from.</p>
+
+  <div class="diagram">
+    <svg viewBox="0 0 680 150" role="img" aria-label="A gel bead carries a primer with four parts: a Read 1 handle, a 16-base cell barcode, a 12-base UMI and a poly(dT) tail that catches the poly(A) tail of an mRNA.">
+      <circle cx="34" cy="50" r="24" fill="#8e8e93"/>
+      <text x="34" y="92" text-anchor="middle" class="svg-s">gel bead</text>
+      <rect x="66" y="32" width="140" height="36" rx="8" fill="#8e8e93"/>
+      <rect x="210" y="32" width="128" height="36" rx="8" fill="#0071e3"/>
+      <rect x="342" y="32" width="104" height="36" rx="8" fill="#bf4800"/>
+      <rect x="450" y="32" width="150" height="36" rx="8" fill="#b38600"/>
+      <text x="136" y="55" text-anchor="middle" class="svg-w">Read 1 handle</text>
+      <text x="274" y="55" text-anchor="middle" class="svg-w">Cell barcode</text>
+      <text x="394" y="55" text-anchor="middle" class="svg-w">UMI</text>
+      <text x="525" y="55" text-anchor="middle" class="svg-w">poly(dT)</text>
+      <text x="136" y="20" text-anchor="middle" class="svg-s">where reading starts</text>
+      <text x="274" y="20" text-anchor="middle" class="svg-s">which cell</text>
+      <text x="394" y="20" text-anchor="middle" class="svg-s">which molecule</text>
+      <text x="525" y="20" text-anchor="middle" class="svg-s">catches the mRNA</text>
+      <text x="452" y="104" class="svg-t" textLength="146" lengthAdjust="spacingAndGlyphs">AAAAAAAAAAAAAAA</text>
+      <line x1="604" y1="99" x2="676" y2="99" stroke="currentColor" stroke-width="2" style="color:var(--ink)"/>
+      <text x="452" y="126" class="svg-s">mRNA poly(A) tail, pairing with the bead</text>
+    </svg>
+    <p class="cap">Every primer on one bead carries the same cell barcode, so the barcode says which cell a molecule came from. Each primer carries its own UMI, so PCR copies of one molecule can be collapsed back into a single count.</p>
   </div>
 
-  <h2>Three instruments, <span class="it">three different questions</span></h2>
-  <p>Library QC uses three measurements, and I first assumed two of them were redundant. They aren't. Each one measures a different physical property and is blind to something the others catch. When they disagree, the disagreement usually tells you what went wrong.</p>
+  <p><strong>On-chip multiplexing</strong> was the part that took me the longest to really understand. Four samples go into one set of chip wells, each through its own inlet with its own colour of gel beads, so every droplet is tagged twice, once for the cell and once for the sample. The four are pooled from then on and only separated again when the reads come off the sequencer.</p>
 
-  <div class="compare-sheet">
-    <div class="compare-head">
-      <div class="col-label">Instrument</div>
-      <div class="col-name"><em>What it measures</em><div class="col-sub">The question it answers</div></div>
-      <div class="col-name">What it can't see<div class="col-sub">Why the others exist</div></div>
-    </div>
-    <div class="compare-row">
-      <div class="c-label">Qubit</div>
-      <div class="c-value">Total dsDNA or RNA mass, by dye binding</div>
-      <div class="c-value">Can't tell library from adapter dimer or carryover</div>
-    </div>
-    <div class="compare-row">
-      <div class="c-label">Fragment Analyzer</div>
-      <div class="c-value">Size distribution and RNA integrity, by capillary electrophoresis</div>
-      <div class="c-value">Can't tell whether a fragment carries working adapters</div>
-    </div>
-    <div class="compare-row">
-      <div class="c-label">qPCR (KAPA)</div>
-      <div class="c-value">Molecules with an adapter at both ends, the ones that will sequence</div>
-      <div class="c-value">Blind to size, so it needs the Fragment Analyzer's average length to correct</div>
-    </div>
-    <div class="compare-row">
-      <div class="c-label">NanoDrop</div>
-      <div class="c-value">Purity ratios, A260/280 and A260/230</div>
-      <div class="c-value">Reads anything absorbing at 260 nm, so its concentration runs high</div>
-    </div>
+  <div class="diagram">
+    <svg viewBox="0 0 680 190" role="img" aria-label="Four samples, each with a different gel bead set, enter one set of chip wells, are pooled into one cDNA and one library, and are split back apart by bead barcode after sequencing.">
+      <g>
+        <rect x="10" y="14" width="110" height="34" rx="17" fill="#0071e3"/><text x="65" y="36" text-anchor="middle" class="svg-w">Sample 1</text>
+        <rect x="10" y="58" width="110" height="34" rx="17" fill="#e0453a"/><text x="65" y="80" text-anchor="middle" class="svg-w">Sample 2</text>
+        <rect x="10" y="102" width="110" height="34" rx="17" fill="#2f9e5a"/><text x="65" y="124" text-anchor="middle" class="svg-w">Sample 3</text>
+        <rect x="10" y="146" width="110" height="34" rx="17" fill="#c99a06"/><text x="65" y="168" text-anchor="middle" class="svg-w">Sample 4</text>
+      </g>
+      <path d="M124 31 C 170 31, 170 97, 200 97 M124 75 C 160 75, 170 97, 200 97 M124 119 C 160 119, 170 97, 200 97 M124 163 C 170 163, 170 97, 200 97" fill="none" stroke="#8e8e93" stroke-width="1.5"/>
+      <rect x="204" y="70" width="130" height="54" rx="14" fill="none" stroke="#8e8e93" stroke-width="1.5"/>
+      <text x="269" y="93" text-anchor="middle" class="svg-t">One set of</text>
+      <text x="269" y="110" text-anchor="middle" class="svg-t">chip wells</text>
+      <path d="M338 97 L 378 97" stroke="#8e8e93" stroke-width="1.5"/>
+      <rect x="382" y="70" width="130" height="54" rx="14" fill="none" stroke="#8e8e93" stroke-width="1.5"/>
+      <text x="447" y="93" text-anchor="middle" class="svg-t">One cDNA,</text>
+      <text x="447" y="110" text-anchor="middle" class="svg-t">one library</text>
+      <path d="M516 97 C 546 97, 546 31, 574 31 M516 97 C 540 97, 546 75, 574 75 M516 97 C 540 97, 546 119, 574 119 M516 97 C 546 97, 546 163, 574 163" fill="none" stroke="#8e8e93" stroke-width="1.5"/>
+      <rect x="578" y="22" width="92" height="18" rx="9" fill="#0071e3"/>
+      <rect x="578" y="66" width="92" height="18" rx="9" fill="#e0453a"/>
+      <rect x="578" y="110" width="92" height="18" rx="9" fill="#2f9e5a"/>
+      <rect x="578" y="154" width="92" height="18" rx="9" fill="#c99a06"/>
+    </svg>
+    <p class="cap">Four samples share one channel and get pulled back apart by their bead barcode. It saves the lab money, and as a bonus, a droplet that shows two sample colours has caught two cells, so some doublets flag themselves.</p>
   </div>
 
-  <h2>The Fragment Analyzer, <span class="it">on my own</span></h2>
-  <p>The core's Fragment Analyzer is a 48-capillary Agilent 5300. It reads four rows of a plate at once and sizes RNA or DNA by pulling it through a gel-filled capillary. I set up my first run under supervision in my second week and have run plates independently since. That covers reading each submission, choosing the kit, planning dilutions, building the plate map, loading, running and reviewing the traces.</p>
-  <p>Most of the skill sits before the plate goes in.</p>
+  <p><strong>Why V(D)J has to be 5′.</strong> The part of a T or B cell receptor that makes each clone unique sits near the 5′ end of its transcript, far from the poly(A) tail, so 3′ reads never reach it. The 5′ kits capture from the other end, and the V(D)J libraries are then pulled out of the same cDNA with two rounds of nested PCR and a double-sided bead cleanup that keeps only the middle size band.</p>
+  <p><strong>Why Multiome runs on nuclei.</strong> The ATAC half asks which parts of the genome are open, so the transposase has to reach chromatin directly. That happens on bulk nuclei before anything goes on the chip, which means the ATAC library is committed before the cells are ever partitioned, and the nuclei prep sets the ceiling for everything that follows.</p>
+
+  <h2>The arithmetic <span class="it">behind it.</span></h2>
+  <p>A lot of my day is quiet math, and getting it right is most of what keeps a run safe. The numbers below are illustrations with standard kit figures, never anyone's actual samples.</p>
+</article>
+
+<div class="wide-block">
+  <div class="bench-grid">
+    <div class="bench-card">
+      <h4>Cells to load</h4>
+      <p>Cells land in droplets at random, so loading more cells means more droplets with two in them. On GEM-X 3′ v4, roughly 1.45 cells go in for every cell you hope to recover, and the multiplet rate climbs about 0.4% per thousand recovered.</p>
+      <div class="eq">want 10,000 → load ≈ 14,500 · multiplets ≈ 4%</div>
+    </div>
+    <div class="bench-card">
+      <h4>Index PCR cycles</h4>
+      <p>Cycle number follows the nanograms going into library construction, so changing an input volume can quietly move a library into a different bracket. Too many cycles means duplicates, too few means a thin library.</p>
+      <div class="eq">5′ V(D)J: 151 to 500 ng → 7 cycles · under 25 ng → 9</div>
+    </div>
+    <div class="bench-card">
+      <h4>qPCR size correction</h4>
+      <p>KAPA qPCR counts molecules that will actually sequence, but its standards are all 452 bp, so the answer has to be scaled by the library's real average size from the Fragment Analyzer.</p>
+      <div class="eq">nM = qPCR nM × (452 ÷ avg bp) × dilution</div>
+    </div>
+    <div class="bench-card">
+      <h4>Normalizing to pool</h4>
+      <p>Every library gets brought to the same molarity before pooling, so equal volumes give each one a fair share of reads. Anything under about 2 µL gets an intermediate dilution first.</p>
+      <div class="eq">20 ng/µL at 500 bp = 20 × 10⁶ ÷ (660 × 500) ≈ 60.6 nM</div>
+    </div>
+    <div class="bench-card">
+      <h4>Double-sided cleanup</h4>
+      <p>Beads bind DNA by size depending on the bead-to-sample ratio. A first cut at 0.5X keeps the supernatant, and topping up to 0.8X keeps the beads, so only the middle band survives.</p>
+      <div class="eq">bead volume = ratio × sample volume</div>
+    </div>
+    <div class="bench-card">
+      <h4>Reads per sample</h4>
+      <p>The last question before loading the AVITI is whether every library will get the depth its experiment needs once the lane is shared.</p>
+      <div class="eq">400 M reads × 0.99 ÷ 24 libraries ≈ 16.5 M each</div>
+    </div>
+  </div>
+</div>
+
+<article class="proj-page">
+  <div class="callout">A field I can't read goes in blank and flagged, never filled in from a pattern. A sheet that refuses to give me a plan is safer than one that gives me a confident wrong one.</div>
+
+  <h2>What I've caught <span class="it">along the way.</span></h2>
+  <p>I keep a failure file next to my work log, one line for every time something went wrong, what caused it, and the rule I took away from it. Some of my favourite lessons came from there.</p>
   <ul>
-    <li><strong>The submission picks the kit.</strong> A high-sensitivity and a standard-sensitivity RNA kit cover concentration bands about a hundred-fold apart. A sample on the wrong one is either invisible or saturated</li>
-    <li><strong>Load neat by default.</strong> Dilute only when a sample sits above its kit's window, and pick the factor by where the top sample lands, leaving headroom because the submitted number is often a NanoDrop reading that runs high</li>
-    <li><strong>RNA and DNA never share a run.</strong> They need different separation gels, different diluent markers and different well volumes, and RNA gets heat-denatured while DNA does not. Mixed submissions get split by gel before the plate map is built</li>
-    <li><strong>No well goes on dry.</strong> All 48 capillaries dip at once, so empty wells get filler to the same volume. Ladders go in fixed positions</li>
-    <li><strong>Controls load on their own terms.</strong> A no-RT control or a blank exists to show that nothing is there. Diluting it to match the rest of the plate cuts the sensitivity of exactly the measurement it was made for</li>
+    <li><strong>Ethanol carried into a PCR.</strong> The last wash in a bead cleanup wasn't fully off before elution, which holds the DNA on the beads and inhibits the next reaction. Now the tube gets checked empty before any buffer goes in.</li>
+    <li><strong>Duplicate names on a submission sheet.</strong> Two rows carried the same sample name, and the multiplexing barcodes showed which one was wrong. I flagged it rather than fixing it myself, because a sample name decides which lab gets which data.</li>
+    <li><strong>A GEM date that came after its cDNA.</strong> One typo, but once a row is in the database nothing downstream would ever contradict it, so it's worth catching while someone can still check.</li>
+    <li><strong>Two ways of numbering tubes.</strong> Two numbering conventions in the same week meant a tube marked 2 could be two different libraries. The core ID from the sheet goes on the tube now, never a sequence number.</li>
   </ul>
-  <p>Some submissions can't be fitted cleanly. One plate arrived with an eleven-fold spread in concentration, going onto a kit whose working window is five-fold. No single dilution factor fits that, so the real decision is which end of the batch to protect. I chose the factor that kept the top sample clear of the ceiling and let the most dilute samples fall below the working floor. Those still sat well above the kit's detection limit, so they still returned a size profile and an integrity score.</p>
-  <p>Reading the traces is its own skill. An RNA integrity score is a shape measurement, so on a near-empty well it scores the shape of noise. A low score can mean three quite different things: nothing in the well, real degradation, or contaminating signal sitting above the top of the ladder. Each one looks different on the trace, and each needs a different response.</p>
+  <p>Most of these are about records rather than chemistry, and in a core I think that's the right place for the care to go. After pooling, the index and the record are the only things linking a read to the lab that sent it, so a labelling mistake is silent and permanent.</p>
 
-  <div class="callout">
-    A field that can't be read goes in blank and flagged, never filled in from a pattern. A sheet that refuses to produce a plan is safer than one that produces a confident wrong one.
-  </div>
+  <h2>Writing it down.</h2>
+  <p>Early on, I turned the 10x user guides into working bench protocols for the assays the core runs, along with a longer reference on the chemistry behind them, so that the why sat right next to the how. They were written for the core and stay there, but writing them is honestly how I learned this work as quickly as I did.</p>
 
-  <h2>10x Genomics <span class="it">single cell</span></h2>
-  <p>The other half of my work is the 10x Genomics GEM-X 5′ workflow with on-chip multiplexing. Cells from four samples are partitioned into droplets on one set of chip wells, each sample with its own colour-coded gel bead set, so every transcript carries a barcode for its cell and its sample. From the same cDNA, the V(D)J step pulls out paired T cell receptor sequences. That only works on 5′ chemistry, because the receptor's variable region sits at the 5′ end of the transcript.</p>
-  <p>I first assisted on a V(D)J prep in my second week and ran the amplification and bead cleanups on my own eight days later. Since then, under supervision, I've run a full GEM loading day and built gene expression and V(D)J libraries. The arithmetic matters here too. Index PCR cycles are set by the nanograms going into library construction, so changing an input volume can move a library into a different cycle bracket. Normalization to a pooling molarity depends on the average fragment size coming back from the Fragment Analyzer.</p>
+  <h2>Before the libraries.</h2>
+  <p>I also handle sample intake and QC for the rest of the core's work. That means Qubit, the Bioanalyzer, and the 48-capillary Agilent Fragment Analyzer, where I read each submission, choose the kit, plan the dilutions and build the plate. I also run Watchmaker mRNA library prep for bulk RNA-seq. The Fragment Analyzer taught me that a single number almost never tells the whole story, because a low integrity score can mean an empty well, real degradation or contamination, and each one looks different on the trace once you know what you're looking for.</p>
 
-  <h2>The <span class="it">failure file</span></h2>
-  <p>Alongside the dated log I keep a failure file. Each entry is what went wrong, what caused it, and the standing rule that comes out of it. A few of mine:</p>
-  <ul>
-    <li><strong>DNA samples loaded into an RNA run.</strong> A single submission held three sample types. Nothing was lost, but it set the rule to split by gel type before building the plate map. The same mistake was caught before loading a few weeks later, which is what the rule is for</li>
-    <li><strong>A sample sheet filled from a pattern.</strong> A cut-off column was completed from the previous run instead of read. Caught before loading, and it produced the blank-and-flag rule above</li>
-    <li><strong>Ethanol carried into a PCR.</strong> The last wash in a bead cleanup wasn't fully removed before elution. That holds DNA on the beads and inhibits the next reaction. Now the tube gets checked empty before buffer goes in</li>
-    <li><strong>Duplicate sample names on a submission sheet.</strong> Flagged to the supervisor instead of corrected on my own, because a sample name decides which lab gets which data file</li>
-  </ul>
-  <p>Several of these are about records rather than chemistry. In a core that's the right emphasis. After pooling, nothing in the data can confirm or contradict which tube became which file. A labelling error is silent, permanent, and discovered by the customer.</p>
-
-  <h2>Still <span class="it">learning</span></h2>
-  <ul>
-    <li>Running the full 10x chain unsupervised, and the 3′ and Multiome workflows</li>
-    <li>Watchmaker mRNA library prep start to finish on my own</li>
-    <li>Normalization, pooling and sequencer run setup on the NovaSeq, AVITI and MiSeq</li>
-    <li>Read-level QC after demultiplexing, with FastQC and MultiQC</li>
-  </ul>
-
-  <h2>Methods and <span class="it">instruments</span></h2>
+  <h2>Methods and <span class="it">instruments.</span></h2>
   <div class="tag-row">
-    <span class="tag">Agilent Fragment Analyzer 5300</span>
-    <span class="tag">Agilent Bioanalyzer</span>
-    <span class="tag">Qubit</span>
-    <span class="tag">RNA integrity (RQN)</span>
-    <span class="tag">10x GEM-X 5′ OCM</span>
-    <span class="tag">V(D)J library prep</span>
-    <span class="tag">SPRI cleanup</span>
-    <span class="tag">Watchmaker mRNA</span>
-    <span class="tag">KAPA qPCR quantification</span>
+    <span class="tag">10x Chromium GEM-X</span>
+    <span class="tag">Next GEM v3.1</span>
+    <span class="tag">On-chip multiplexing</span>
+    <span class="tag">V(D)J</span>
+    <span class="tag">Cell surface protein</span>
+    <span class="tag">Epi Multiome ATAC + GEX</span>
+    <span class="tag">SPRI size selection</span>
+    <span class="tag">KAPA qPCR</span>
     <span class="tag">Eppendorf epMotion</span>
-    <span class="tag">Sample intake</span>
-    <span class="tag">Library normalization</span>
+    <span class="tag">Element AVITI</span>
+    <span class="tag">Agilent Fragment Analyzer</span>
+    <span class="tag">Bioanalyzer</span>
+    <span class="tag">Qubit</span>
+    <span class="tag">Watchmaker mRNA</span>
   </div>
 
   <div class="live-block">
     <div class="live-inner">
-      <div class="live-kicker">§ Related</div>
-      <h3>Why I take intake specs <span class="it">seriously.</span></h3>
-      <p>In a graduate CRISPR module, an amplicon went to Sanger sequencing at an A260/230 of 0.68 on the strength of an acceptable concentration, and came back unreadable. A core's intake specs exist to catch exactly that. The process development report goes through that run step by step.</p>
-      <a href="pd-report.html" class="btn btn-primary">See the Deviation report →</a>
+      <div class="live-kicker">Related</div>
+      <h3>Why I take intake specs seriously.</h3>
+      <p>In a graduate CRISPR module, an amplicon went to Sanger at an A260/230 of 0.68 on the strength of a good-looking concentration, and came back unreadable. A core's intake specs exist to catch exactly that.</p>
+      <a href="pd-report.html" class="more">Read the Deviation report</a>
     </div>
   </div>
 
-  <p><em>Note:</em> this page describes methods and my own role only. It contains no customer, sample, or sequence data, and no names of the labs the core serves.</p>
+  <p style="font-size:14px;color:var(--ink-faint)">This page describes methods and my own role only. It contains no customer, sample or sequence data, and no names of the labs the core serves.</p>
 
-  <a href="../projects.html" class="back" style="margin-top:3rem">← Back to all work</a>
+  <a href="../projects.html" class="back" style="margin-top:2rem">‹ All work</a>
 </article>
 
 <footer>
   <div class="footer-grid">
-    <div class="footer-brand">Manthan <em>Joshi.</em><span>CGT / Boston / 2026</span></div>
+    <div class="footer-brand">Manthan <em>Joshi.</em><span>Boston, Massachusetts</span></div>
     <div>
       <h4>Navigate</h4>
-      <a href="../index.html">Home</a>      <a href="../resume.html">Résumé</a>
+      <a href="../index.html">Home</a>
+      <a href="../about.html">About</a>
+      <a href="../resume.html">Résumé</a>
       <a href="../contact.html">Contact</a>
     </div>
     <div>
@@ -192,8 +251,8 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <div>© 2026 MANTHAN SHRIRAM JOSHI</div>
-    <div>DESIGNED IN BOSTON</div>
+    <div>© 2026 Manthan Shriram Joshi</div>
+    <div>Designed in Boston</div>
   </div>
 </footer>
 
