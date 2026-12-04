@@ -11,14 +11,17 @@ A multi-page static portfolio site. No JavaScript, no build step, no dependencie
 
 ```
 my-portfolio/
-  index.html              Home (About + Direction + How I Work + Timeline)
+  index.html              Home (Whitehead lead + About + Direction + How I Work + Timeline)
   projects.html           Work index, finished projects
   ongoing.html            In-progress projects
   resume.html             Résumé page with embedded PDF
   contact.html            Contact
   styles.css              Shared stylesheet
   manthan.jpg             Headshot
-  resume.pdf              Current résumé
+  resume.pdf              Current résumé, generated from resume-source/
+  resume-source/
+    resume.html           Editable résumé source
+    build.js              Regenerates resume.pdf (node resume-source/build.js)
   undergrad-thesis.pdf    M4 thesis (linked from the M4 page)
   projects/
     pd-report.html        Deviation
@@ -30,6 +33,7 @@ my-portfolio/
     copd-msc.html         Alveolus
     aav9-igf1.html        Satellite
     taxon-search.html     Taxonomer
+    whitehead-gtc.html    Core
 ```
 
 ---
@@ -49,6 +53,7 @@ Each project has a short codename shown on cards and page heros.
 | 07 | Satellite | AAV9 and IGF-1 for muscle regeneration              |
 | 08 | Taxonomer | Taxon search engine                                 |
 | 09 | Deviation | HPRT1 process development report                    |
+| 10 | Core      | Whitehead Genome Technology Core (current role)     |
 
 Numbers are IDs, not rank. Assign the next one up when you add a project.
 
@@ -180,7 +185,11 @@ Also update the Roles column on `resume.html`, find `<h4>Roles</h4>`.
 
 ## How to update the résumé
 
-Export as PDF, rename to `resume.pdf`, upload it over the existing one. The embedded viewer picks it up automatically.
+The PDF is generated from `resume-source/resume.html`. Edit that file, then run `node resume-source/build.js` from the repo root (needs Node and Playwright). That overwrites `resume.pdf`, and the embedded viewer picks it up automatically.
+
+If you'd rather keep the résumé in Word, export as PDF, rename to `resume.pdf` and upload it over the existing one. Then the HTML source is stale, so delete `resume-source/` or keep it in step.
+
+Also update the snapshot on `resume.html` (Roles, Research, Core skills) when the résumé changes.
 
 ---
 
@@ -212,6 +221,8 @@ Claims already retired, do not reintroduce them anywhere:
 **Background.** `--bg: #0f0f0e;` in the same block.
 
 **Headshot.** Replace `manthan.jpg`, same filename. Square or near-square works best.
+
+**Whitehead feature.** `index.html`, find `<!-- ================= NOW: WHITEHEAD ================= -->`. The role labels in the ladder (Independent, Supervised, Assisted) come from the GTC work journal. Only promote one when the journal does.
 
 **About bio.** `index.html`, find `<!-- ================= ABOUT ================= -->`.
 
@@ -253,12 +264,13 @@ The comparison table and the workflow both collapse to one column below 900px. N
 
 ## Open items
 
-- `resume.html` and `contact.html` still need the Ongoing nav link added
-- The Direction section on the homepage still names business development, product strategy, translational science, regulatory affairs and medical affairs. The résumé is now a process development and analytical development résumé. Rewrite it to lead with PD, AD and CMC, with commercial as where that leads
+- **Whitehead job title.** The GTC work journal doesn't record your title, so the site and résumé name the core but not a role. Add it to the hero, the timeline, `resume.html` and `resume-source/resume.html` once confirmed
+- **Whitehead content is methods only.** No customer, PI, sample or sequence data, no lab names, no prices. Keep it that way, and check anything new against the IP agreement before it goes up
 - `crispr-thesis.html` links out to `manthan-joshi.github.io/CRISPR-Project/`. That write-up predates the audit and may still report an ICE indel rate. Check it or drop the link
-- "LNP Delivery" in the homepage scroller is doing more work than a class pitch and one drug delivery course can support
-- The Graduate degree date says 2026. Update once it's conferred
-- Roles on `resume.html` will need updating when the TA and VP roles end
+- The Graduate degree date says December 2026. Update once it's conferred
+- Update the ladder on the homepage as GTC skills move from supervised to independent
+
+Done in the December 2026 revamp: the homepage now leads with Whitehead, the Direction section leads with PD, AD and CMC, "LNP Delivery" is gone from the scroller, the Ongoing nav link is on every page, the Reagene title matches the résumé (Associate Scientist), and the résumé PDF no longer carries the retired claims.
 
 ---
 
