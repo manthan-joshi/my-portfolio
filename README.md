@@ -208,9 +208,9 @@ Claims already retired, do not reintroduce them anywhere:
 
 ## Easy tweaks
 
-**Look.** A quiet, editorial "sample record": white paper, near-black ink, hairline rules, left-aligned columns and squared buttons. Headlines are Instrument Serif, text is Instrument Sans, and small labels use IBM Plex Mono. Any `<span class="it">` inside a headline renders in serif italic teal. The homepage hero pairs the headline with a sample-label card (barcode strip and Name / Role / Site / Since / Focus fields). Dark mode follows the visitor's system setting, with its own colour block under `prefers-color-scheme:dark` in `styles.css`. Keep it inspired by, never copied from, any big product site: no borrowed palettes, pill buttons or stock link phrases.
+**Look.** A quiet, editorial "sample record": a midnight-blue ground, soft white text, hairline rules, left-aligned columns and squared buttons. Headlines are Instrument Serif, text is Instrument Sans, and small labels use IBM Plex Mono. Any `<span class="it">` inside a headline renders in serif italic, in the accent blue. The homepage hero pairs the headline with a sample-label card (barcode strip and Name / Role / Site / Since / Focus fields). The site is dark in every browser; there is no separate light mode. Keep it inspired by, never copied from, any big product site: no borrowed palettes, pill buttons or stock link phrases.
 
-**Colours.** One accent, `--accent:#0d6862` (reagent teal; `#5fc4b8` in dark mode), used for italics, eyebrows, links and bullets. `--deep` is the dark band behind "Let's talk". Change both the light and dark blocks.
+**Colours.** All in the `:root` block of `styles.css`. Ground `--bg:#0b1424` (midnight blue), one accent `--accent:#9fc3ea` (pale moonlight blue) for italics, eyebrows, links and bullets, and `--yellow:#e3bd5a` for the droplets that catch a cell. `--deep` is the darker band behind "Let's talk".
 
 **Headshot.** Replace `manthan.jpg`, same filename. Square or near-square works best.
 
