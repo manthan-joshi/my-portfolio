@@ -208,9 +208,9 @@ Claims already retired, do not reintroduce them anywhere:
 
 ## Easy tweaks
 
-**Look.** Light, quiet product-page style: one sans-serif family (system SF Pro on Apple devices, Inter elsewhere), two-tone headlines, rounded tiles. Any `<span class="it">` inside a headline renders as the gray second tone. Dark mode follows the visitor's system setting, with its own colour block under `prefers-color-scheme:dark` in `styles.css`.
+**Look.** A quiet, editorial "sample record": white paper, near-black ink, hairline rules, left-aligned columns and squared buttons. Headlines are Instrument Serif, text is Instrument Sans, and small labels use IBM Plex Mono. Any `<span class="it">` inside a headline renders in serif italic teal. The homepage hero pairs the headline with a sample-label card (barcode strip and Name / Role / Site / Since / Focus fields). Dark mode follows the visitor's system setting, with its own colour block under `prefers-color-scheme:dark` in `styles.css`. Keep it inspired by, never copied from, any big product site: no borrowed palettes, pill buttons or stock link phrases.
 
-**Colours.** `--accent:#bf4800` is used sparingly for eyebrows and highlights. `--link` and `--btn` are the blue for links and buttons. Change both the light and dark blocks.
+**Colours.** One accent, `--accent:#0d6862` (reagent teal; `#5fc4b8` in dark mode), used for italics, eyebrows, links and bullets. `--deep` is the dark band behind "Let's talk". Change both the light and dark blocks.
 
 **Headshot.** Replace `manthan.jpg`, same filename. Square or near-square works best.
 
@@ -249,7 +249,7 @@ The comparison table and the workflow both collapse to one column below 900px. N
 - Primary contact is `manthan2001@gmail.com`. Phone is on the Contact page, remove it if you'd rather it wasn't public
 - GitHub username `manthan-joshi` is linked in every footer. Update everywhere if it ever changes
 - Voice: warm, first person, reflective, flowing sentences joined with commas. Gratitude where it's real. Specific over grand
-- Fonts: system SF Pro on Apple devices, Inter from Google Fonts elsewhere
+- Fonts: Instrument Serif, Instrument Sans and IBM Plex Mono from Google Fonts
 
 ---
 

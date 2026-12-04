@@ -7,7 +7,7 @@
 <meta name="description" content="Manthan Joshi, a co-op in the Whitehead Institute's Genome Technology Core, running 10x Genomics single cell assays from the chip through to sequencing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -24,19 +24,32 @@
 </nav>
 
 <section class="hero">
-  <div class="wrap">
-    <p class="eyebrow">Manthan Joshi</p>
+  <div>
+    <p class="eyebrow">Manthan Joshi, Boston</p>
     <h1>Single cell, <span class="it">made with care.</span></h1>
-    <p class="subhead">I'm a co-op at the Whitehead Institute, and I spend my days making single cell libraries, from the chip all the way to the sequencer.</p>
+    <p class="lede">I'm a co-op at the Whitehead Institute, and I spend my days making single cell libraries, from the chip all the way to the sequencer, a little better with every run.</p>
     <div class="cta-row">
-      <a href="projects/whitehead-gtc.html" class="btn btn-primary">See the work</a>
+      <a href="projects/whitehead-gtc.html" class="btn btn-primary">Read the 10x story</a>
       <a href="resume.html" class="more">Résumé</a>
     </div>
   </div>
 
-  <!-- Droplet stream. Most droplets hold a bead and nothing else; a few catch a cell. -->
-  <div class="stream-tile" aria-hidden="true">
-    <div class="stream">
+  <div class="label-card" aria-label="Summary">
+    <div class="bars" aria-hidden="true"></div>
+    <dl>
+      <dt>Name</dt><dd>Manthan Joshi</dd>
+      <dt>Role</dt><dd>Co-op, Genome Technology Core</dd>
+      <dt>Site</dt><dd>Whitehead Institute, Cambridge MA</dd>
+      <dt>Since</dt><dd>October 2026</dd>
+      <dt>Focus</dt><dd>10x single cell, chip to sequencer</dd>
+    </dl>
+    <div class="id"><span>MSc, Cell and Gene Therapies</span><span>2026</span></div>
+  </div>
+</section>
+
+<!-- Droplet stream. Most droplets hold a bead and nothing else; a few catch a cell. -->
+<div class="stream-band" aria-hidden="true">
+  <div class="stream">
       <span class="drop" style="--y:34px;--s:24px;--o:.5;--t:26s;--d:-3s;--sx:8%"></span>
       <span class="drop" style="--y:30px;--s:24px;--o:.5;--t:26s;--d:-10s;--sx:34%"></span>
       <span class="drop cell" style="--y:36px;--s:24px;--o:.5;--t:26s;--d:-16s;--sx:58%"></span>
@@ -56,10 +69,9 @@
       <span class="drop" style="--y:162px;--s:30px;--o:.75;--t:21s;--d:-11s;--sx:60%"></span>
       <span class="drop cell" style="--y:158px;--s:30px;--o:.75;--t:21s;--d:-15s;--sx:72%"></span>
       <span class="drop" style="--y:160px;--s:30px;--o:.75;--t:21s;--d:-19s;--sx:94%"></span>
-    </div>
-    <p class="stream-cap">A 10x chip makes thousands of droplets like these, each about a nanoliter. Most only ever hold a bead, and the few that catch a cell are where the data comes from.<br><i class="k-bead"></i>Bead<i class="k-cell"></i>Cell</p>
   </div>
-</section>
+  <div class="stream-cap"><span>A 10x chip makes thousands of droplets like these, each about a nanoliter. Most only ever hold a bead, and the few that catch a cell are where the data comes from.</span><span><i class="k-bead"></i>Bead<i class="k-cell"></i>Cell</span></div>
+</div>
 
 <!-- ================= WORK ================= -->
 <section class="band alt">
@@ -77,7 +89,7 @@
         <div class="chips">
           <span>3′ GEX</span><span>3′ with protein</span><span>5′ GEX and V(D)J</span><span>5′ with protein and V(D)J</span><span>On-chip multiplexing</span><span>Next GEM v3.1</span><span>Epi Multiome</span>
         </div>
-        <span class="more">Learn more</span>
+        <span class="more">Read about the work</span>
       </a>
 
       <a href="projects/pd-report.html" class="tile">
@@ -91,7 +103,7 @@
         <p class="eyebrow dim">Undergraduate thesis</p>
         <h3>Getting a membrane protein <span class="it">to dissolve.</span></h3>
         <p>The first time I really felt what a research problem is like. Solubilization was the bottleneck, and a new detergent buffer brought soluble recovery up by roughly 48%.</p>
-        <span class="more">Read more</span>
+        <span class="more">Read the thesis story</span>
       </a>
     </div>
   </div>
@@ -145,8 +157,8 @@
   </div>
 </section>
 
-<section class="cta-block band alt">
-  <h2>Let's talk.</h2>
+<section class="cta-block">
+  <h2>Let's <span class="it">talk.</span></h2>
   <p class="sub">If you're building something in single cell, genomics or cell and gene therapy, I'd really love to hear about it. I'm always up for a good conversation.</p>
   <div class="cta-row">
     <a href="mailto:manthan2001@gmail.com" class="btn btn-primary">Email me</a>
